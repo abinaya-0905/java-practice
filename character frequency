@@ -1,0 +1,20 @@
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      HashMap<Character,Integer>map=new HashMap<>();
+      int s=175437871;
+      int count=0;
+      String a=Integer.toString(s);
+      for(char x:a.toCharArray()) {
+        map.put(x,map.getOrDefault(x,0)+1);
+      }
+      System.out.println(map);
+      for(int x:map.values()) {
+        if(x>1) {
+          count=count+1;
+        }
+      }
+      System.out.println(count);
+    }
+}
